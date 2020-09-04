@@ -106,4 +106,9 @@ All the InternalFluentTQL specifications must override the method getFluentTQLSp
 3. If the sensitive information does 'not goes through' the sanitizer then there will be a taint flow, therefore all the sanitizer must be passed to "notThrough()".
 4. Finally, Taint flow ends in the sink method, therefore sink methods are passed to "to()".
 5. The error message can be customized using "error()".
-6. The location at which the error message should be displayed in the IDE can be configured using "at()".</br>"at()" takes the argument enum LOCATION. LOCATION can be SOURCE (displays at source method location), sink (displays at sink method location), or SOURCEANDSINK (display at both source and sink method location.
+6. The location at which the error message should be displayed in the IDE can be configured using "at()".</br>"at()" takes the argument enum LOCATION. LOCATION can be SOURCE (displays at source method location), sink (displays at sink method location), or SOURCEANDSINK (display at both source and sink method location).
+
+More than one method can be merged using the "MethodSet". The "MethodSet" behavior is like an OR operator.</br>
+More than one TaintFLowQuery can be combined using the "QueriesSet", even "QueriesSet" behavior also like an OR operator.
+
+
