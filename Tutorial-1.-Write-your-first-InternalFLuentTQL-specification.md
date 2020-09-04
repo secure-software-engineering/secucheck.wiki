@@ -47,3 +47,8 @@ The sensitive information that goes into the method is configured using the Inpu
 
 An example of the information that flows into the method:
 In the method sanitize, the first parameter is the user input that is sensitive information. To configure this in InternalFluentTQL, param() with the parameter id can be used. The first parameter is 0 in InternalFluentTQL specification.
+
+An example of the information that comes out from the method:
+In the method sanitize, the return value is the sanitized user input. To configure this in InternalFluentTQL, returnValue() can be used.
+
+Sometimes, we also need to configure that the sensitive information may flow through "this" object. For this, thisObject() can be used.
