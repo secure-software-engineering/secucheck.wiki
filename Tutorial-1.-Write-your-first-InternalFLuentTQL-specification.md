@@ -52,3 +52,48 @@ An example of the information that comes out from the method:
 In the method sanitize, the return value is the sanitized user input. To configure this in InternalFluentTQL, returnValue() can be used.
 
 Sometimes, we also need to configure that the sensitive information may flow through "this" object. For this, thisObject() can be used.
+
+Below is the complete InternalFluentTQL specification for our example SQL-Injection.
+
+```java
+public class SimpleSQLInjectionSpec implements FluentTQLUserInterface {
+    /**
+     * Source
+     */
+    Method source = new MethodConfigurator("java.util.Scanner: java.lang.String nextLine()")
+            .out().returnValue().configure();
+
+    /**
+     * sanitize method is OWASP HTML sanitizer, which sanitizes the special characters so that SQL Injection does not occur. It is a simple example, For security, it's better to use
+     * encodeForSQL or make the settings of sanitizing method to avoid SQL Injection.
+     */
+    Method sanitizer = new MethodConfigurator("org.owasp.html.PolicyFactory: java.lang.String sanitize(java.lang.String)")
+            .in().param(0)
+            .out().returnValue().configure();
+
+    /**
+     * Sink
+     */
+    Method sink = new MethodConfigurator("java.sql.Statement: java.sql.ResultSet executeQuery(java.lang.String)")
+            .in().param(0).configure();
+
+    /**
+     * Returns the Internal FluentTQL specification
+     *
+     * @return Internal FluentTQL specification
+     */
+    public List<FluentTQLSpecification> getFluentTQLSpecification() {
+        TaintFlowQuery myTF = new TaintFlowQueryBuilder()
+                .from(source)
+                .notThrough(sanitizer)
+                .to(sink)
+                .report("There is a SQL Injection - CWE89!!!")
+                .at(LOCATION.SOURCEANDSINK)
+                .build();
+
+        List<FluentTQLSpecification> myFluentTQLSpecs = new ArrayList<FluentTQLSpecification>();
+        myFluentTQLSpecs.add(myTF);
+
+        return myFluentTQLSpecs;
+    }
+}
