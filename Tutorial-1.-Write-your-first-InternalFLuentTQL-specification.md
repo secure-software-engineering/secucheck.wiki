@@ -23,8 +23,8 @@ public class SimpleSQLInjection {
 
         PolicyFactory POLICY_DEFINITION = new HtmlPolicyBuilder().toFactory();
 
-        // Sanitizer: Method sanitize is a sanitizer that sanitizes the user input.
-        String employeeID = POLICY_DEFINITION.sanitize(userInput);
+        // Sanitizer: Method sanitize is a sanitizer that sanitizes the user input, therefore, the below line should be uncommented to avoid SQL-Injection.
+        //String employeeID = POLICY_DEFINITION.sanitize(userInput);
 
         Connection myConnection = DriverManager.getConnection("jdbc:hsqldb:mem:EMPLOYEES", "test", "test");
         Statement myStatement = myConnection.createStatement();
