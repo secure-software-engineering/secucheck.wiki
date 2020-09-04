@@ -4,7 +4,7 @@ For the security vulnerabilities example [click here](https://github.com/secure-
 For the InternalFluentTQL specification of the respective security vulnerability [click here](https://github.com/secure-software-engineering/secucheck-magpiebridge/tree/master/de.fraunhofer.iem.secucheck.InternalFluentTQL.catalog/src/main/java/de/fraunhofer/iem/secucheck/InternalFluentTQL/Specifications).
 </br>
 
-Let's take a simple SQL-Injection example. The below example code contains the SQL-Injection.
+Let's take a simple [SQL-Injection example](https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/de.fraunhofer.iem.secucheck.InternalFluentTQL.catalog/src/main/java/de/fraunhofer/iem/secucheck/InternalFluentTQL/catalog/SQLInjection/CWE89/SimpleSQLInjection.java). The below example code contains the SQL-Injection.
 
 ```java
 public class SimpleSQLInjection {
@@ -59,7 +59,7 @@ In the method sanitize, the return value is the sanitized user input. To configu
 
 Sometimes, we also need to configure that the sensitive information may flow through "this" object. For this, thisObject() can be used.
 
-Below is the complete InternalFluentTQL specification for our example SQL-Injection.
+Below is the complete [InternalFluentTQL specification](https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/de.fraunhofer.iem.secucheck.InternalFluentTQL.catalog/src/main/java/de/fraunhofer/iem/secucheck/InternalFluentTQL/Specifications/SQLInjection/CWE89/SimpleSQLInjectionSpec.java) for our example SQL-Injection.
 
 ```java
 public class SimpleSQLInjectionSpec implements FluentTQLUserInterface {
