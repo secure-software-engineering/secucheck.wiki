@@ -43,4 +43,7 @@ Method sanitizer = new MethodConfigurator("org.owasp.html.PolicyFactory: java.la
             .out().returnValue().configure();
 ```
 
-The sensitive information may flow into the method or come out of the method. The sensitive information that goes into the method is configured using the InputDeclaration (in()) and the sensitive information that comes out of the method is configured using OutputDeclaration (out()).
+The sensitive information that goes into the method is configured using the InputDeclaration (in()) and the sensitive information that comes out of the method is configured using OutputDeclaration (out()). 
+
+An example of the information that flows into the method:
+In the method
