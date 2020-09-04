@@ -1,1 +1,1 @@
-Internal
+InternalFluentTQL is a Domain-Specific-Language to specify the Taint-Flows.
