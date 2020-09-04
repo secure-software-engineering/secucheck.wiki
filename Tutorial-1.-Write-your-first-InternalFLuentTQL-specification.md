@@ -16,21 +16,20 @@ public class SimpleSQLInjection {
     public static ResultSet getEmployeeInformationWithSanitizer() throws SQLException {
         Scanner mySC = new Scanner(System.in);
 
-        // Method nextLine is a source that takes input from user.
+        // Soure: Method nextLine is a source that takes input from user.
         String userInput = mySC.nextLine();
 
         mySC.close();
 
         PolicyFactory POLICY_DEFINITION = new HtmlPolicyBuilder().toFactory();
 
-        // Method sanitize is a sanitizer that sanitizes the user input.
+        // Sanitizer: Method sanitize is a sanitizer that sanitizes the user input.
         String employeeID = POLICY_DEFINITION.sanitize(userInput);
 
         Connection myConnection = DriverManager.getConnection("jdbc:hsqldb:mem:EMPLOYEES", "test", "test");
         Statement myStatement = myConnection.createStatement();
 
-        // Method executeQuery is a sink that perform sensitive operation and leaks the
-        // data.
+        // Sink: Method executeQuery is a sink that performs sensitive operation and leaks the data.
         ResultSet queryResult = myStatement.executeQuery("SELECT * FROM EMPLOYEE where EID = " + employeeID);
 
         return queryResult;
