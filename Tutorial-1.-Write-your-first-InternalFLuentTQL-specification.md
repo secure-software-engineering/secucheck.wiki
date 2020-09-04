@@ -1,16 +1,6 @@
 Let's take a simple SQL-Injection example. The below example code contains the SQL-Injection.
 
 ```java
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.ResultSet;
-import java.sql.SQLException;
-import java.sql.Statement;
-import java.util.Scanner;
-
-import org.owasp.html.HtmlPolicyBuilder;
-import org.owasp.html.PolicyFactory;
-
 public class SimpleSQLInjection {
 
     public static ResultSet getEmployeeInformationWithSanitizer() throws SQLException {
