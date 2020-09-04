@@ -1,3 +1,6 @@
+Note: Links for the examples.
+Links for the security vulnerabilities example: 
+
 Let's take a simple SQL-Injection example. The below example code contains the SQL-Injection.
 
 ```java
@@ -6,7 +9,7 @@ public class SimpleSQLInjection {
     public static ResultSet getEmployeeInformationWithSanitizer() throws SQLException {
         Scanner mySC = new Scanner(System.in);
 
-        // Soure: Method nextLine is a source that takes input from user.
+        // Source: Method nextLine is a source that takes input from the user.
         String employeeID = mySC.nextLine();
 
         mySC.close();
