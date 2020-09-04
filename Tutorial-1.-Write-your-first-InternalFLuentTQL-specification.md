@@ -37,3 +37,11 @@ public class SimpleSQLInjection {
     }
 }
 ```
+
+For InternalFluentTQL specification, Class must implements de.fraunhofer.iem.secucheck.InternalFluentTQL.fluentInterface.SpecificationInterface.FluentTQLUserInterface.
+```java
+public class SimpleSQLInjectionSpec implements FluentTQLUserInterface {
+```
+All these methods(source, sanitizer, required propagators, and sink) has to be declared in InternalFluentTQL. The below example shows how to define the method.
+
+```java
