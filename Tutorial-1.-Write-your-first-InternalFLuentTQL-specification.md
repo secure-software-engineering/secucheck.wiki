@@ -35,6 +35,10 @@ import de.fraunhofer.iem.secucheck.InternalFluentTQL.fluentInterface.Specificati
 public class SimpleSQLInjectionSpec implements FluentTQLUserInterface {
 ...
 ```
-All these methods(source, sanitizer, required propagators, and sink) has to be declared in InternalFluentTQL. The below example shows how to define the method.
+All the methods(source, sanitizer, required propagators, and sink) has to be defined in InternalFluentTQL. The below example shows how to define the method.
 
 ```java
+Method sanitizer = new MethodConfigurator("org.owasp.html.PolicyFactory: java.lang.String sanitize(java.lang.String)")
+            .in().param(0)
+            .out().returnValue().configure();
+```
