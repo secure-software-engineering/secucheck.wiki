@@ -97,3 +97,10 @@ public class SimpleSQLInjectionSpec implements FluentTQLUserInterface {
         return myFluentTQLSpecs;
     }
 }
+
+All the InternalFluentTQL specifications must override the method getFluentTQLSpecification(). 
+
+1. Taint Flow must start from the source, therefore all the source methods must be passed to "from()".</br>
+2. If the sensitive information goes 'through' the required propagator or the de-sanitizer then there will be a taint flow, therefore these methods are passed to "through()".
+3. If the sensitive information does 'not goes through' the sanitizer then there will be a taint flow, therefore all the sanitizer must be passed to "notThrough()".
+4. Finally Taint flow end in sink methods, therefore sink methods are passed to "to()".
