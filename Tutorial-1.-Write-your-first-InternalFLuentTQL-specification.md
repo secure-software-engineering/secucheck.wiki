@@ -1,5 +1,8 @@
 Note: Links for the examples.
-Links for the security vulnerabilities example: 
+For the security vulnerabilities example [click here](https://github.com/secure-software-engineering/secucheck-magpiebridge/tree/master/de.fraunhofer.iem.secucheck.InternalFluentTQL.catalog/src/main/java/de/fraunhofer/iem/secucheck/InternalFluentTQL/catalog).
+</br>
+For the InternalFluentTQL specification of the respective security vulnerability [click here](https://github.com/secure-software-engineering/secucheck-magpiebridge/tree/master/de.fraunhofer.iem.secucheck.InternalFluentTQL.catalog/src/main/java/de/fraunhofer/iem/secucheck/InternalFluentTQL/Specifications).
+</br>
 
 Let's take a simple SQL-Injection example. The below example code contains the SQL-Injection.
 
