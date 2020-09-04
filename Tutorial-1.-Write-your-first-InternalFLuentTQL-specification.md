@@ -46,4 +46,4 @@ Method sanitizer = new MethodConfigurator("org.owasp.html.PolicyFactory: java.la
 The sensitive information that goes into the method is configured using the InputDeclaration (in()) and the sensitive information that comes out of the method is configured using OutputDeclaration (out()). 
 
 An example of the information that flows into the method:
-In the method
+In the method sanitize, the first parameter is the user input that is sensitive information. To configure this in InternalFluentTQL, param() with the parameter id can be used. The first parameter is 0 in InternalFluentTQL specification.
