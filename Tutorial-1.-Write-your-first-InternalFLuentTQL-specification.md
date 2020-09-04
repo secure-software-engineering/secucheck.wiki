@@ -104,4 +104,6 @@ All the InternalFluentTQL specifications must override the method getFluentTQLSp
 1. Taint Flow must start from the source, therefore all the source methods must be passed to "from()".</br>
 2. If the sensitive information goes 'through' the required propagator or the de-sanitizer then there will be a taint flow, therefore these methods are passed to "through()".
 3. If the sensitive information does 'not goes through' the sanitizer then there will be a taint flow, therefore all the sanitizer must be passed to "notThrough()".
-4. Finally, Taint flow end in sink methods, therefore sink methods are passed to "to()".
+4. Finally, Taint flow ends in the sink method, therefore sink methods are passed to "to()".
+5. The error message can be customized using "error()".
+6. The location at which the error message should be displayed in the IDE can be configured using "at()".</br>"at()" takes the argument enum LOCATION. LOCATION can be SOURCE (displays at source method location), sink (displays at sink method location), or SOURCEANDSINK (display at both source and sink method location.
