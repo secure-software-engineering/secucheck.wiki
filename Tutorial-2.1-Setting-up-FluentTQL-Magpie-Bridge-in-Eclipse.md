@@ -4,4 +4,4 @@ To setup FluentTQL-Magpie Bridge in Eclipse, download the FluentTQL-Magpie Bridg
 
 [Link](https://github.com/MagpieBridge/MagpieBridge/wiki/Tutorial-1.-Create-your-first-project-with-MagpieBridge-for-soot-based-analysis)
 
-Once, the setup has been completed, FluentTQL-Magpie Bridge opens a configuration page to configure the analysis. To learn about the FluentTQL-Magpie Bridge configuration page click [here](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-3.-FluentTQL-Magpie-Bridge-Configuration-Page.).
+Once, the setup has been completed, FluentTQL-Magpie Bridge opens a configuration page to configure the analysis (Note: it takes some time to open the Configuration page). To learn about the FluentTQL-Magpie Bridge configuration page click [here](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-3.-FluentTQL-Magpie-Bridge-Configuration-Page.).
