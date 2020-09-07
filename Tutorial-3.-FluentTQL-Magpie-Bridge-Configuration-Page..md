@@ -1,1 +1,2 @@
-config
+Once the FluentTQL-Magpie Bridge has been set up, it opens the below configuration page.
+![FirstconfigurationPage](https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/Config1.JPG)
