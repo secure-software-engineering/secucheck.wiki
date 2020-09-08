@@ -1,8 +1,21 @@
-# Welcome to the InternalFluentTQL wiki!
+# Welcome to the SecuCheck Documentation!
 
-## - [About InternalFluentTQL DSL.](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/About-InternalFluentTQL-DSL)
-## - Tutorials.
+[SecuCheck](https://secucheck.github.io/) is a tool for static detection of taint-style vulnerabilities. The tool runs within the user's integrated development environment (IDE). It is implemented as a [MagpieBridge](https://github.com/MagpieBridge/MagpieBridge) server and supports multiple IDEs, such as Eclipse, Visual Studio Code, IntelliJ Idea, etc. 
+
+The vulnerabilities are specified in a Java internal domain-specific language named fluentTQL. 
+
+## [About fluentTQL DSL](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/About-InternalFluentTQL-DSL)
+
+## Installation Guides
+- [Eclipse](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-2.1-Setting-up-FluentTQL-Magpie-Bridge-in-Eclipse)
+- TODO: Visual Studio Code
+- TODO: IntelliJ Idea
+
+## Tutorials
+- [Write your first fluentTQL specification](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-1.-Write-your-first-InternalFLuentTQL-specification) 
+- [How to use the SecuCheck configuration page?](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-3.-FluentTQL-Magpie-Bridge-Configuration-Page.)
+
 **Note:** These projects are not yet deployed. Links will be updated soon its deployed.
-- [Tutorial 1. Write your first InternalFLuentTQL specification](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-1.-Write-your-first-InternalFLuentTQL-specification) 
+
 
 
