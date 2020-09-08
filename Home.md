@@ -4,7 +4,7 @@
 
 The vulnerabilities are specified in a Java internal domain-specific language named fluentTQL. 
 
-### [About fluentTQL DSL](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/About-InternalFluentTQL-DSL)
+### [About fluentTQL DSL](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/About-FluentTQL-DSL)
 
 ## Installation Guides
 - [Eclipse](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-2.1-Setting-up-FluentTQL-Magpie-Bridge-in-Eclipse)
