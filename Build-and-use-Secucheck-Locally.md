@@ -48,3 +48,10 @@ Go to, Windows -> Preferences -> Language Servers, and then click on Add button
 <p align="center">
     <img src="https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/eclipseConfig1.JPG">
 </p>
+
+Once the Add button is clicked, a window will pop up, in that window, 
+Expand "Text" and select "Java Source File", and then on the right side, expand "Program" and then select your configuration that we created in the step 1.
+
+<p align="center">
+    <img src="https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/eclipseConfig2.JPG">
+</p>
