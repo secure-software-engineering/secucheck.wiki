@@ -1,4 +1,4 @@
-# Build Secucheck application.
+# Build Secucheck application locally.
 1. Clone "secucheck-core" project
 ```shell
 git clone https://github.com/secure-software-engineering/secucheck-core.git
