@@ -58,4 +58,4 @@ Expand "Text" and select "Java Source File", and then on the right side, expand 
 
 And finally click on "Ok" and then "Apply and Close". Later, FluentTQL-MagpieBridge will open the configuration page for each opened projects. To know how to use Configuration page click [here.](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-3.-FluentTQL-Magpie-Bridge-Configuration-Page.)
 
-* Note: For testing, "de.fraunhofer.iem.secucheck.InternalFluentTQL.catalog" in the cloned "secucheck-magpiebridge" project, this contains both vulnerable application as well as FluentTQL specificaitons.
+* Note: For testing, "de.fraunhofer.iem.secucheck.InternalFluentTQL.catalog" in the cloned "secucheck-magpiebridge" project can be used, this contains both vulnerable application as well as corresponding FluentTQL specificaitons.
