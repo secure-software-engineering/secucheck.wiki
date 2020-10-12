@@ -10,7 +10,7 @@ git clone https://github.com/secure-software-engineering/secucheck-core.git
 mvn clean install
 ```
 
-3. Clone "secucheck-magpiebridge" project"
+3. Clone "secucheck-magpiebridge" project
 ```shell
 git clone https://github.com/secure-software-engineering/secucheck-magpiebridge.git
 ```
