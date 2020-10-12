@@ -27,6 +27,8 @@ mvn clean install
 
 # Use the locally built secucheck in Eclipse.
 
-1. Create a new External Tool COnfiguration.
+1. Create a new External Tool Configuration.
+
+
 In eclipse, go to External Tool Configuration settings.
 Run -> External Tools -> External Tools Configurations..., then a window pops up. In that window right click on "Program" and select "New Configuration"
