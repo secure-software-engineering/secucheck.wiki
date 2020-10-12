@@ -43,6 +43,7 @@ Run -> External Tools -> External Tools Configurations..., then a window pops up
 In step 5, we built the FluentTQLMagpieBridge jar, please provide that jar path in the arguments tab. Note: It is very important that we should provide the path of an jar-with-dependecies jar file.
 
 2. Run the configuration.
+
 Go to, Windows -> Preferences -> Language Servers, and then click on Add button
 <p align="center">
     <img src="https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/eclipseConfig1.JPG">
