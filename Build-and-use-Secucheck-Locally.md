@@ -36,7 +36,7 @@ Run -> External Tools -> External Tools Configurations..., then a window pops up
     <img src="https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/eclipseConfig.JPG">
 </p>
 
-* give an name to configuration in Name textfield
+* give a name to configuration in Name textfield
 * give the path of the java 1.8 exe file in Location textfield
 * In the Arguments textfield: -jar {FluentTQLMagpieBridge with dependencies jar path}
 
