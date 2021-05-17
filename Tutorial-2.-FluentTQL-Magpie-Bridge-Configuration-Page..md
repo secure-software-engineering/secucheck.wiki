@@ -6,7 +6,7 @@ In the above configuration page, below the SecuCheck title, it shows the project
 ![SecondconfigurationPage](https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/Config2.JPG)
 In the second configuration page, please select the Internal-FluentTQL specification that the analysis should use to analyze the programs, and second, please select the Java class that the analysis uses as an entry point for the analysis and then click the "Submit Configuration" button that will be at the bottom of the page.
 
-![Button](https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/button.JPG)
+![Button](https://github.com/secure-software-engineering/secucheck/blob/SC-1.0.0/doc/Config2.JPG)
 
 Then the FluentTQL-Magpie Bridge configures the analysis, then to run the analysis click the "Run Analysis" button.
 
