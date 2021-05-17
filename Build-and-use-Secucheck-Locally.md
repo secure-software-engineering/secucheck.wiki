@@ -4,9 +4,10 @@
 git clone https://github.com/secure-software-engineering/secucheck-core.git
 ```
 
-2. Build the "secucheck-core" project. For this, go to de/fraunhofer/iem/secucheck/analysis/releng directory in the cloned secucheck-core project and run the below command. If you have any problem building this project, please look at the "[secucheck-core](https://github.com/secure-software-engineering/secucheck-core)"
+2. Build the "secucheck-core" project. For this, run the mvn install command in the root directory of the secucheck-core project. If you have any problem building this project, please look at the "[secucheck-core](https://github.com/secure-software-engineering/secucheck-core)"
  documentation.
 ```shell
+cd secucheck-core
 mvn clean install
 ```
 
