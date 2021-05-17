@@ -9,7 +9,7 @@ The vulnerabilities are specified in a Java internal domain-specific language na
 ### [Build Secucheck locally](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Build-and-use-Secucheck-Locally)
 
 ## Installation Guides
-- [Eclipse](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-2.1-Setting-up-FluentTQL-Magpie-Bridge-in-Eclipse)
+- [Eclipse](https://github.com/secure-software-engineering/secucheck/wiki/Use-SecuCheck-in-Eclipse-IDE.)
 - TODO: Visual Studio Code
 - TODO: IntelliJ Idea
 
