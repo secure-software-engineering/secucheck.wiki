@@ -8,10 +8,10 @@ Below are the functionality of the main buttons.
 - Submit Configuration: Submits the currently configured settings to the SecuCheck.
 - Run Analysis: Runs the analysis based on the previously submitted configuration settings.
 - Cancel Analysis: Cancels the running analysis.
-- Clear Result Markers: Clears the markers on the IDE created by this instance of the configuration page. Note: This will not clear the markers that is created by other application or other instance of the SecuCheck.
+- Clear Result Markers: Clears the markers on the IDE created by this instance of the configuration page. Note: This will not clear the markers that are created by other applications or other instances of the SecuCheck.
 - Select All: Selects all the opened tab.
 - Deselect All: De-Selects all the opened tab.
 
-In the second configuration page, please select the Internal-FluentTQL specification that the analysis should use to analyze the programs from zhe "FluentTQL Specification" tab, and second, please select the Java class that the analysis uses as an entry point for the analysis from the "Entry Points" tab. Selects the solver fro the "Analysis Solver" tab. Then, click the "Submit Configuration" button to submit the configuration to the SecuCheck.
+In the second configuration page, please select the Internal-FluentTQL specification that the analysis should use to analyze the programs from the "FluentTQL Specification" tab, and second, please select the Java class that the analysis uses as an entry point for the analysis from the "Entry Points" tab. Selects the solver from the "Analysis Solver" tab. Then, click the "Submit Configuration" button to submit the configuration to the SecuCheck.
 
-Then the FluentTQL-Magpie Bridge configures the analysis, then to run the analysis click the "Run Analysis" button.
+Finally, click the "Run Analysis" button to run the analysis.
