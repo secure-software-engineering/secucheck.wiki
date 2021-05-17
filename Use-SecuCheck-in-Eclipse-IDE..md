@@ -6,7 +6,7 @@ In eclipse, go to External Tool Configuration settings.
 Run -> External Tools -> External Tools Configurations..., then a window pops up. In that window right click on "Program" and select "New Configuration"
 
 <p align="center">
-    <img src="https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/eclipseConfig.JPG">
+    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.0.0/doc/eclipseConfig.JPG">
 </p>
 
 * give a name to configuration in Name textfield
