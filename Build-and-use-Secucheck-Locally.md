@@ -16,16 +16,6 @@ mvn clean install
 git clone https://github.com/secure-software-engineering/secucheck.git
 ```
 
-4. Build InternalFluentTQL. For this, go to de/fraunhofer/iem/secucheck/InternalFluentTQL directory in the cloned secucheck-magpiebridge project and run the below command
-```shell
-mvn clean install
-```
-
-5. Build "FluentTQLMagpieBridge". For this, go to de/fraunhofer/iem/secucheck/FluentTQLMagpieBridge directory in the cloned secucheck-magpiebridge project and run the below command
-```shell
-mvn clean install
-```
-
 # Use the locally built secucheck in Eclipse.
 
 1. Create a new External Tool Configuration.
