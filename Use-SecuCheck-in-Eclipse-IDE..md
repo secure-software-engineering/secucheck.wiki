@@ -26,7 +26,7 @@ Once the Add button is clicked, a window will pop up, in that window,
 Expand "Text" and select "Java Source File", and then on the right side, expand "Program" and then select your configuration that we created in the step 1.
 
 <p align="center">
-    <img src="https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/eclipseConfig2.JPG">
+    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.0.0/doc/eclipseConfig2.JPG">
 </p>
 
 And finally click on "Ok" and then "Apply and Close". Later, FluentTQL-MagpieBridge will open the configuration page for each opened projects. To know how to use Configuration page click [here.](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-3.-FluentTQL-Magpie-Bridge-Configuration-Page.)
