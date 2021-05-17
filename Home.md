@@ -6,7 +6,7 @@ The vulnerabilities are specified in a Java internal domain-specific language na
 
 ### [About fluentTQL DSL](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/About-FluentTQL-DSL)
 
-### [Build and use Secucheck locally](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Build-and-use-Secucheck-Locally)
+### [Build Secucheck locally](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Build-and-use-Secucheck-Locally)
 
 ## Installation Guides
 - [Eclipse](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-2.1-Setting-up-FluentTQL-Magpie-Bridge-in-Eclipse)
