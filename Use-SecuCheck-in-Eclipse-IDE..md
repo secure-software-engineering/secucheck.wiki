@@ -11,9 +11,9 @@ Run -> External Tools -> External Tools Configurations..., then a window pops up
 
 * give a name to configuration in Name textfield
 * give the path of the java 1.8 exe file in Location textfield
-* In the Arguments textfield: -jar {FluentTQLMagpieBridge with dependencies jar path}
+* In the Arguments textfield: -jar {secucheck-magpie with dependencies jar path}
 
-In step 5, we built the FluentTQLMagpieBridge jar, please provide that jar path in the arguments tab. Note: It is very important that we should provide the path of an jar-with-dependecies jar file.
+Use the secucheck-magpie jar from the release or use the locally built secucheck-magpie jar with dependency jar, please provide that jar path in the arguments tab. Note: It is very important that we should provide the path of an jar-with-dependecies jar file.
 
 2. Run the configuration.
 
