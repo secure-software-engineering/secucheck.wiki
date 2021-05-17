@@ -11,9 +11,9 @@ cd secucheck-core
 mvn clean install
 ```
 
-3. Clone "secucheck-magpiebridge" project
+3. Clone "secucheck" project
 ```shell
-git clone https://github.com/secure-software-engineering/secucheck-magpiebridge.git
+git clone https://github.com/secure-software-engineering/secucheck.git
 ```
 
 4. Build InternalFluentTQL. For this, go to de/fraunhofer/iem/secucheck/InternalFluentTQL directory in the cloned secucheck-magpiebridge project and run the below command
