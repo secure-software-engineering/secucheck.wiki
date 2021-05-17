@@ -9,10 +9,10 @@ Below are the functionality of the main buttons.
 - Run Analysis: Runs the analysis based on the previously submitted configuration settings.
 - Cancel Analysis: Cancels the running analysis.
 - Clear Result Markers: Clears the markers on the IDE created by this instance of the configuration page. Note: This will not clear the markers that is created by other application or other instance of the SecuCheck.
-- Select All: Selects all the opened checkboxes.
-- Deselect All: De-Selects all the opened checkboxes.
+- Select All: Selects all the opened tab.
+- Deselect All: De-Selects all the opened tab.
 
-In the second configuration page, please select the Internal-FluentTQL specification that the analysis should use to analyze the programs, and second, please select the Java class that the analysis uses as an entry point for the analysis and then click the "Submit Configuration" button that will be at the bottom of the page.
+In the second configuration page, please select the Internal-FluentTQL specification that the analysis should use to analyze the programs from zhe "FluentTQL Specification" tab, and second, please select the Java class that the analysis uses as an entry point for the analysis from the "Entry Points" tab. Selects the solver fro the "Analysis Solver" tab. Then, click the "Submit Configuration" button to submit the configuration to the SecuCheck.
 
 ![Button](https://github.com/secure-software-engineering/secucheck/blob/SC-1.0.0/doc/Config3.JPG)
 
