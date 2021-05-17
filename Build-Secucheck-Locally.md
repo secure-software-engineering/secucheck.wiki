@@ -1,5 +1,5 @@
 # Build Secucheck application locally.
-1. Build Boomerang manually
+1. Build Boomerang manually.
 Currently, Boomerang that is used by SecuCheck is not yet released. Therefore, Developers have to build the Boomerang locally for now. 
 
 Clone the boomerang repository.
