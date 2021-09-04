@@ -7,7 +7,7 @@
 File >> Settings (Ctrl + Alt + S) >> Plugins >> Click on Settings Icon >> Install Plugin from Disk...
 
 <p align="center">
-    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.0.0/doc/eclipseConfig.JPG">
+    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.1.0/doc/installPluginInIntelliJ.jpg">
 </p>
 
 3. A new window pops up where you can select the file. Here, please select the MagpieBridgeLSPSupport-1.1 zip file that you downloaded in step 2 and click OK. Once installation is completed, restart the IntelliJ IDEA IDE.
@@ -16,7 +16,7 @@ File >> Settings (Ctrl + Alt + S) >> Plugins >> Click on Settings Icon >> Instal
 1. File >> Settings (Ctrl + Alt + S) >> MagpieBridge LSP Configuration as shown in the below image
 
 <p align="center">
-    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.0.0/doc/eclipseConfig.JPG">
+    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.1.0/doc/configurationInIntelliJ.jpg">
 </p>
 
 2. Provide the Java 1.8 executable location in the "JVM path" text field
@@ -29,5 +29,5 @@ Use the "secucheck-magpie" jar from the [release](https://github.com/secure-soft
 5. After you run the analysis, and once the analysis is completed, the result will be available in the "Auto-build" tab as shown in the below image.
 
 <p align="center">
-    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.0.0/doc/eclipseConfig.JPG">
+    <img src="https://github.com/secure-software-engineering/secucheck/blob/SC-1.1.0/doc/intelliJOutput.jpg">
 </p>
