@@ -11,7 +11,7 @@ The vulnerabilities are specified in a Java internal domain-specific language na
 ## Installation Guides
 - [Eclipse](https://github.com/secure-software-engineering/secucheck/wiki/Use-SecuCheck-in-Eclipse-IDE.)
 - TODO: Visual Studio Code
-- TODO: IntelliJ Idea
+- [IntelliJ IDEA](https://github.com/secure-software-engineering/secucheck/wiki/Use-SecuCheck-in-IntelliJ-IDE.)
 
 ## Tutorials
 - [Write your first fluentTQL specification](https://github.com/secure-software-engineering/secucheck-magpiebridge/wiki/Tutorial-1.-Write-your-first-InternalFLuentTQL-specification) 
