@@ -22,6 +22,6 @@ File >> Settings (Ctrl + Alt + S) >> Plugins >> Click on Settings Icon >> Instal
 2. Provide the Java 1.8 executable location in "JVM path" text field
 3. In the "Jar file path" text-field: provide the full path of the {secucheck-magpie with dependencies jar path}
 
-Use the "secucheck-magpie" jar from the [release](https://github.com/secure-software-engineering/secucheck/releases/tag/SC-1.1.0) or use the locally built secucheck-magpie jar with dependency jar, please provide that jar path in the arguments tab. Note: It is very important that we should provide the path of an jar-with-dependecies jar file.
+Use the "secucheck-magpie" jar from the [release](https://github.com/secure-software-engineering/secucheck/releases/tag/SC-1.1.0) or use the locally built secucheck-magpie jar with dependency jar, please provide that absolute jar path in the "Jar file path" text-field. Note: If you are using the manually built secucheck jar file, then tt is very important that we should provide the path of a jar-with-dependecies jar file.
 
 4. Click OK
