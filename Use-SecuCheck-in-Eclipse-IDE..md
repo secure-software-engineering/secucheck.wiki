@@ -30,3 +30,6 @@ Expand "Text" and select "Java Source File", and then on the right side, expand 
 </p>
 
 And finally, click on "Ok" and then "Apply and Close". Later, FluentTQL-MagpieBridge will open the configuration page for each opened project. To know how to use the Configuration page click [here.](https://github.com/secure-software-engineering/secucheck/wiki/Tutorial-2.-FluentTQL-Magpie-Bridge-Configuration-Page.)
+
+### Note:
+If a console pops up every time, then please disable the focusing on console option. Please refer to this [link](https://georgik.rocks/how-to-disable-stealing-of-focus-by-console-in-eclipse/) to disable those options.
