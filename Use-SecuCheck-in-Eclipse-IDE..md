@@ -17,7 +17,7 @@ Use the secucheck-magpie jar from the [release](https://github.com/secure-softwa
 
 2. Run the configuration.
 
-Go to, Windows -> Preferences -> Language Servers, and then click on Add button
+Go to, Windows -> Preferences -> Language Servers, and then click on Add button. If you do not have Language Servers plugin, then install the new software in Eclipse using the link install lsp4e - http://download.eclipse.org/lsp4e/releases/latest/ 
 <p align="center">
     <img src="https://github.com/secure-software-engineering/secucheck-magpiebridge/blob/master/doc/eclipseConfig1.JPG">
 </p>
